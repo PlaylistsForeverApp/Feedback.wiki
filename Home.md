@@ -170,6 +170,7 @@ Playlists Forever has not sold any personal information to third parties for a b
 **Your rights with respect to your personal data**
 
 _Right to request deletion of the data - Request to delete_
+
 You can ask for the deletion of your personal information. If you ask us to delete your personal information, we will respect your request and delete your personal information, subject to certain exceptions provided by law, such as (but not limited to) the exercise by another consumer of his or her right to free speech, our compliance requirements resulting from a legal obligation or any processing that may be required to protect against illegal activities. 
 
 **Right to be informed - Request to know**
