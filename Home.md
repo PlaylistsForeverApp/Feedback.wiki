@@ -13,4 +13,17 @@ In this privacy notice, if we refer to:
 
 The purpose of this privacy notice is to explain to you in the clearest way possible what information we collect, how we use it, and what rights you have in relation to it. If there are any terms in this privacy notice that you do not agree with, please discontinue use of our Services immediately. 
 
-**Please read this privacy notice carefully, as it will help you understand what we do with the information that we collect. **
+**Please read this privacy notice carefully, as it will help you understand what we do with the information that we collect.**
+
+# TABLE OF CONTENTS 
+1. WHAT INFORMATION DO WE COLLECT? 
+1. WILL YOUR INFORMATION BE SHARED WITH ANYONE? 
+1. WHO WILL YOUR INFORMATION BE SHARED WITH? 
+1. HOW LONG DO WE KEEP YOUR INFORMATION? 
+1. HOW DO WE KEEP YOUR INFORMATION SAFE? 
+1. WHAT ARE YOUR PRIVACY RIGHTS? 
+1. CONTROLS FOR DO-NOT-TRACK FEATURES 
+1. DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS? 9. DO WE MAKE UPDATES TO THIS NOTICE? 
+1. HOW CAN YOU CONTACT US ABOUT THIS NOTICE? 
+1. HOW CAN YOU REVIEW, UPDATE OR DELETE THE DATA WE COLLECT FROM YOU?
+
