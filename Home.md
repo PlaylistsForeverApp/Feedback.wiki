@@ -16,7 +16,7 @@ The purpose of this privacy notice is to explain to you in the clearest way poss
 **Please read this privacy notice carefully, as it will help you understand what we do with the information that we collect.**
 
 # TABLE OF CONTENTS 
-1. WHAT INFORMATION DO WE COLLECT? 
+1. [WHAT INFORMATION DO WE COLLECT?](  https://github.com/PlaylistsForeverApp/Feedback/wiki#1-what-information-do-we-collect)
 1. WILL YOUR INFORMATION BE SHARED WITH ANYONE? 
 1. WHO WILL YOUR INFORMATION BE SHARED WITH? 
 1. HOW LONG DO WE KEEP YOUR INFORMATION? 
