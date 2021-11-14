@@ -34,7 +34,7 @@ The purpose of this privacy notice is to explain to you in the clearest way poss
 
 We collect personal information that you voluntarily provide to us when you express an interest in obtaining information about us or our products and Services, when you participate in activities on the App or otherwise when you contact us. 
 
-The personal information that we collect depends on the context of your interactions with us and the App, the choices you make and the products and features you use. The personal information we collect may include the following: 
+The personal information that we collect depends on the context of your interactions with us and the App, the choices you make and the products and features you use.
 
 All personal information that you provide to us must be true, complete and accurate, and you must notify us of any changes to such personal information. 
 
