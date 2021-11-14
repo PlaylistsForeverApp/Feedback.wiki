@@ -69,7 +69,7 @@ More specifically, we may need to process your data or share your personal infor
 
 - **Vendors, Consultants and Other Third-Party Service Providers**. We may share your data with third-party vendors, service providers, contractors or agents who perform services for us or on our behalf and require access to such information to do that work. Examples include: payment processing, data analysis, email delivery, hosting services, customer service and marketing efforts. We may allow selected third parties to use tracking technology on the App, which will enable them to collect data on our behalf about how you interact with our App over time. This information may be used to, among other things, analyze and track data, determine the popularity of certain content, pages or features, and better understand online activity. Unless described in this notice, we do not share, sell, rent or trade any of your information with third parties for their promotional purposes. We have contracts in place with our data processors, which are designed to help safeguard your personal information. This means that they cannot do anything with your personal information unless we have instructed them to do it. They will also not share your personal information with any organization apart from us. They also commit to protect the data they hold on our behalf and to retain it for the period we instruct.
 
-#3. WHO WILL YOUR INFORMATION BE SHARED WITH?
+# 3. WHO WILL YOUR INFORMATION BE SHARED WITH?
 
 **In Short**: We only share information with the following categories of third parties. 
 
