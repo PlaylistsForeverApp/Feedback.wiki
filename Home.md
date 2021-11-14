@@ -204,6 +204,17 @@ additionally provided information as soon as we finish verifying you.
 
 To exercise these rights, you can contact us by email at PlaylistsForeverApp@Gmail.com, or by referring to the contact details at the bottom of this document. If you have a complaint about how we handle your data, we would like to hear from you. 
 
+# 9. DO WE MAKE UPDATES TO THIS NOTICE? 
+
+**In Short**: Yes, we will update this notice as necessary to stay compliant with relevant laws. 
+
+We may update this privacy notice from time to time. The updated version will be indicated by an updated "Revised" date and the updated version will be effective as soon as it is accessible. If we make material changes to this privacy notice, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this privacy notice frequently to be informed of how we are protecting your information. 
+
+# 10. HOW CAN YOU CONTACT US ABOUT THIS NOTICE? 
+If you have questions or comments about this notice, you may email us at PlaylistsForeverApp@Gmail.com
+
+# 11. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU? 
+Based on the applicable laws of your country, you may have the right to request access to the personal information we collect from you, change that information, or delete it in some circumstances. To request to review, update, or delete your personal information, please visit: https://github.com/PlaylistsForeverApp. 
 
 
 
