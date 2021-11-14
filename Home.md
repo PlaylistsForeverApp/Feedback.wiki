@@ -16,17 +16,17 @@ The purpose of this privacy notice is to explain to you in the clearest way poss
 **Please read this privacy notice carefully, as it will help you understand what we do with the information that we collect.**
 
 # TABLE OF CONTENTS 
-1. [WHAT INFORMATION DO WE COLLECT?](  https://github.com/PlaylistsForeverApp/Feedback/wiki#1-what-information-do-we-collect)
-1. [WILL YOUR INFORMATION BE SHARED WITH ANYONE?]( https://github.com/PlaylistsForeverApp/Feedback/wiki#2-will-your-information-be-shared-with-anyone)
+1. [WHAT INFORMATION DO WE COLLECT?](https://github.com/PlaylistsForeverApp/Feedback/wiki#1-what-information-do-we-collect)
+1. [WILL YOUR INFORMATION BE SHARED WITH ANYONE?](https://github.com/PlaylistsForeverApp/Feedback/wiki#2-will-your-information-be-shared-with-anyone)
 1. [WHO WILL YOUR INFORMATION BE SHARED WITH?](https://github.com/PlaylistsForeverApp/Feedback/wiki#3-who-will-your-information-be-shared-with)
 1. [HOW LONG DO WE KEEP YOUR INFORMATION?](https://github.com/PlaylistsForeverApp/Feedback/wiki#4-how-long-do-we-keep-your-information)
-1. [HOW DO WE KEEP YOUR INFORMATION SAFE?] (https://github.com/PlaylistsForeverApp/Feedback/wiki#5-how-do-we-keep-your-information-safe)
-1. [WHAT ARE YOUR PRIVACY RIGHTS?] (https://github.com/PlaylistsForeverApp/Feedback/wiki#6-what-are-your-privacy-rights)
-1. [CONTROLS FOR DO-NOT-TRACK FEATURES] (https://github.com/PlaylistsForeverApp/Feedback/wiki#7-controls-for-do-not-track-features)
-1. [DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?] (https://github.com/PlaylistsForeverApp/Feedback/wiki#8-do-california-residents-have-specific-privacy-rights)
-1. [DO WE MAKE UPDATES TO THIS NOTICE?] (https://github.com/PlaylistsForeverApp/Feedback/wiki#9-do-we-make-updates-to-this-notice)
-1. [HOW CAN YOU CONTACT US ABOUT THIS NOTICE?] (https://github.com/PlaylistsForeverApp/Feedback/wiki#10-how-can-you-contact-us-about-this-notice)
-1. [HOW CAN YOU REVIEW, UPDATE OR DELETE THE DATA WE COLLECT FROM YOU?] (https://github.com/PlaylistsForeverApp/Feedback/wiki#11-how-can-you-review-update-or-delete-the-data-we-collect-from-you)
+1. [HOW DO WE KEEP YOUR INFORMATION SAFE?](https://github.com/PlaylistsForeverApp/Feedback/wiki#5-how-do-we-keep-your-information-safe)
+1. [WHAT ARE YOUR PRIVACY RIGHTS?](https://github.com/PlaylistsForeverApp/Feedback/wiki#6-what-are-your-privacy-rights)
+1. [CONTROLS FOR DO-NOT-TRACK FEATURES](https://github.com/PlaylistsForeverApp/Feedback/wiki#7-controls-for-do-not-track-features)
+1. [DO CALIFORNIA RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?](https://github.com/PlaylistsForeverApp/Feedback/wiki#8-do-california-residents-have-specific-privacy-rights)
+1. [DO WE MAKE UPDATES TO THIS NOTICE?](https://github.com/PlaylistsForeverApp/Feedback/wiki#9-do-we-make-updates-to-this-notice)
+1. [HOW CAN YOU CONTACT US ABOUT THIS NOTICE?](https://github.com/PlaylistsForeverApp/Feedback/wiki#10-how-can-you-contact-us-about-this-notice)
+1. [HOW CAN YOU REVIEW, UPDATE OR DELETE THE DATA WE COLLECT FROM YOU?](https://github.com/PlaylistsForeverApp/Feedback/wiki#11-how-can-you-review-update-or-delete-the-data-we-collect-from-you)
 
 # 1. WHAT INFORMATION DO WE COLLECT?
 ## Personal information you disclose to us
