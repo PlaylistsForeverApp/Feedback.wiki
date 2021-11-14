@@ -145,7 +145,7 @@ We may also collect other personal information outside of these categories insta
 - Participation in customer surveys or contests; and 
 - Facilitation in the delivery of our Services and to respond to your inquiries.
 
-**How do we use and share your personal information? **
+**How do we use and share your personal information?**
 
 More information about our data collection and sharing practices can be found in this privacy notice. 
 
