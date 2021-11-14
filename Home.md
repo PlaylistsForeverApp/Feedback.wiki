@@ -153,7 +153,7 @@ You may contact us by email at PlaylistsForeverApp@Gmail.com, or by referring to
 
 If you are using an authorized agent to exercise your right to opt-out we may deny a request if the authorized agent does not submit proof that they have been validly authorized to act on your behalf. 
 
-**Will your information be shared with anyone else? **
+**Will your information be shared with anyone else?**
 
 We may disclose your personal information with our service providers pursuant to a written contract between us and each service provider. Each service provider is a for profit entity that processes the information on our behalf. 
 
