@@ -49,6 +49,23 @@ The information we collect includes:
 
 - _Device Data._ We collect device data such as information about your computer, phone, tablet or other device you use to access the App. Depending on the device used, this device data may include information such as your IP address (or proxy server), device and application identification numbers, location, browser type, hardware model Internet service provider and/or mobile carrier, operating system and system configuration information. 
 
+# 2. WILL YOUR INFORMATION BE SHARED WITH ANYONE? 
+
+**In Short**: We only share information with your consent, to comply with laws, to provide you with services, to protect your rights, or to fulfill business obligations.
+
+**Consent**: We may process your data if you have given us specific consent to use your personal information for a specific purpose. 
+
+**Legitimate Interests**: We may process your data when it is reasonably necessary to achieve our legitimate business interests. 
+
+**Performance of a Contract**: Where we have entered into a contract with you, we may process your personal information to fulfill the terms of our contract. 
+
+**Legal Obligations**: We may disclose your information where we are legally required to do so in order to comply with applicable law, governmental requests, a judicial proceeding, court order, or legal process, such as in response to a court order or a subpoena (including in response to public authorities to meet national security or law enforcement requirements). 
+
+**Vital Interests**: We may disclose your information where we believe it is necessary to investigate, prevent, or take action regarding potential violations of our policies, suspected fraud, situations involving potential threats to the safety of any person and illegal activities, or as evidence in litigation in which we are involved. 
+
+
+
+
 
 
 
