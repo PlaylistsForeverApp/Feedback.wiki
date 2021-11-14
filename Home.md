@@ -184,7 +184,7 @@ Depending on the circumstances, you have a right to know:
 - The categories of third parties to whom the personal information was sold or disclosed for a business purpose
 - And the business or commercial purpose for collecting or selling personal information
 
-In accordance with applicable law, we are not obligated to provide or delete consumer information that is de-identified in response to a consumer request or to re identify individual data to verify a consumer request. 
+In accordance with applicable law, we are not obligated to provide or delete consumer information that is de-identified in response to a consumer request or to re-identify individual data to verify a consumer request.
 
 **Right to Non-Discrimination for the Exercise of a Consumer’s Privacy Rights**
 
