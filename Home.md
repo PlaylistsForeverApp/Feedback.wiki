@@ -40,7 +40,7 @@ All personal information that you provide to us must be true, complete and accur
 
 ## Information automatically collected 
 
-**In Short**: Some information — such as your Internet Protocol (IP) address and/or browser and device characteristics — is collected automatically when you visit our App. 
+**In Short**:  Some information — such as your Internet Protocol (IP) address and/or browser and device characteristics — is collected automatically when you visit our App. 
 
 We automatically collect certain information when you visit, use or navigate the App. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our App and other technical information. This information is primarily needed to maintain the security and operation of our App, and for our internal analytics and reporting purposes.
 
